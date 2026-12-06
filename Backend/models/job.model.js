@@ -20,7 +20,7 @@ const jobSchema = new mongoose.Schema({
     experienceLevel: {
         type: Number,
         required: true
-    }
+    },
     location: {
         type: String,
         required: true
@@ -33,7 +33,7 @@ const jobSchema = new mongoose.Schema({
         type: Number,
         required: true
     },
-    comany: {
+    company: {
         type: mongoose.Schema.Types.ObjectId,
         ref: 'Company',
         required: true
