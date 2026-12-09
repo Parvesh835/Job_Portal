@@ -31,8 +31,8 @@ const Navbar = () => {
           {
             !user ? (
               <div className='flex gap-2 items-center'>
-                <Button variant="outline" className="text-black">Login</Button>
-                <Button className="bg-[#6A38c2] hover:bg-[#5b30a6]" >Signup</Button>
+                <Link to="/login"><Button variant="outline" className="text-black">Login</Button></Link>
+                <Link to='/signup'><Button className="bg-[#6A38c2] hover:bg-[#5b30a6]" >Signup</Button></Link>
               </div>
             ) :
               <Popover>
